@@ -7,6 +7,8 @@
 - [Think You Understand The Single Responsibility Princible?](https://hackernoon.com/you-dont-understand-the-single-responsibility-principle-abfdd005b137)
 - [The Good, The Bad and The Singleton](http://rcardin.github.io/design/programming/2015/07/03/the-good-the-bad-and-the-singleton.html)
 - [Component Based Architecture in Games](https://www.raywenderlich.com/2806-introduction-to-component-based-architecture-in-games)
+- [About Components](http://gameprogrammingpatterns.com/component.html)
+- [About Entity Component System](https://www.gamedev.net/articles/programming/general-and-gameplay-programming/the-entity-component-system-c-game-design-pattern-part-1-r4803/)
 
 **To Remember Quotes & Princibles**
 
