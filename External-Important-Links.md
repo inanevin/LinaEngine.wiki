@@ -1,2 +1,2 @@
-Component Based Game Engine Architecture -> http://www.randygaul.net/2013/05/20/component-based-engine-design/
-Game Engine Logic -> https://www.gamasutra.com/blogs/MichaelKissner/20151027/257369/Writing_a_Game_Engine_from_Scratch__Part_1_Messaging.php
+- [Component Based Engine Architecture](http://www.randygaul.net/2013/05/20/component-based-engine-design/)
+- [Game Engine Architecture](https://www.gamasutra.com/blogs/MichaelKissner/20151027/257369/Writing_a_Game_Engine_from_Scratch__Part_1_Messaging.php) 
