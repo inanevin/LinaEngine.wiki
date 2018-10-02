@@ -9,6 +9,7 @@
 - [Component Based Architecture in Games](https://www.raywenderlich.com/2806-introduction-to-component-based-architecture-in-games)
 - [About Components](http://gameprogrammingpatterns.com/component.html)
 - [About Entity Component System](https://www.gamedev.net/articles/programming/general-and-gameplay-programming/the-entity-component-system-c-game-design-pattern-part-1-r4803/)
+- [A Nice Discussion About Dependency Injection In Game Engines](http://www.mcshaffry.com/GameCode/index.php/Thread/1805-Dependency-Injection-in-a-game-engine/)
 
 **To Remember Quotes & Princibles**
 
