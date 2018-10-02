@@ -1,3 +1,3 @@
 - [Component Based Engine Architecture](http://www.randygaul.net/2013/05/20/component-based-engine-design/)
-- [Game Engine Architecture](https://www.gamasutra.com/blogs/MichaelKissner/20151027/257369/Writing_a_Game_Engine_from_Scratch__Part_1_Messaging.php)
+- [Game Engine Architecture ->Info About: Basic Architecture - Memory - GPU](https://www.gamasutra.com/blogs/MichaelKissner/20151027/257369/Writing_a_Game_Engine_from_Scratch__Part_1_Messaging.php)
 - [Important Points About Cache-Friendly Programming](http://igoro.com/archive/gallery-of-processor-cache-effects/) 
