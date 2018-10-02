@@ -4,7 +4,8 @@
 - [Game Engine Architecture ->Info About: Basic Architecture - Memory - GPU](https://www.gamasutra.com/blogs/MichaelKissner/20151027/257369/Writing_a_Game_Engine_from_Scratch__Part_1_Messaging.php)
 - [Important Points About Cache-Friendly Programming](http://igoro.com/archive/gallery-of-processor-cache-effects/) 
 - [What Every Programmer Should Know About Memory](https://www.akkadia.org/drepper/cpumemory.pdf)
-
+- [Think You Understand The Single Responsibility Princible?](https://hackernoon.com/you-dont-understand-the-single-responsibility-principle-abfdd005b137)
+- [The Good, The Bad and The Singleton](http://rcardin.github.io/design/programming/2015/07/03/the-good-the-bad-and-the-singleton.html)
 
 **To Remember Quotes & Princibles**
 
