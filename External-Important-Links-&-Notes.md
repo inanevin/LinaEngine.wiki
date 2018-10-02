@@ -6,6 +6,7 @@
 - [What Every Programmer Should Know About Memory](https://www.akkadia.org/drepper/cpumemory.pdf)
 - [Think You Understand The Single Responsibility Princible?](https://hackernoon.com/you-dont-understand-the-single-responsibility-principle-abfdd005b137)
 - [The Good, The Bad and The Singleton](http://rcardin.github.io/design/programming/2015/07/03/the-good-the-bad-and-the-singleton.html)
+- [Component Based Architecture in Games](https://www.raywenderlich.com/2806-introduction-to-component-based-architecture-in-games)
 
 **To Remember Quotes & Princibles**
 
