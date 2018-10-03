@@ -12,6 +12,7 @@
 - [A Nice Discussion About Dependency Injection In Game Engines](http://www.mcshaffry.com/GameCode/index.php/Thread/1805-Dependency-Injection-in-a-game-engine/)
 - [10 Mistakes About Smart Pointers](http://www.acodersjourney.com/2016/05/top-10-dumb-mistakes-avoid-c-11-smart-pointers/)
 - [Several Dependency Injection Methods](https://vladris.com/blog/2016/07/06/dependency-injection-in-c.html)
+- [Command Pattern](http://gameprogrammingpatterns.com/command.html)
 
 **To Remember Quotes & Princibles**
 
