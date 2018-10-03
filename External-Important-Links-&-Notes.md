@@ -13,6 +13,9 @@
 - [10 Mistakes About Smart Pointers](http://www.acodersjourney.com/2016/05/top-10-dumb-mistakes-avoid-c-11-smart-pointers/)
 - [Several Dependency Injection Methods](https://vladris.com/blog/2016/07/06/dependency-injection-in-c.html)
 - [Command Pattern](http://gameprogrammingpatterns.com/command.html)
+- [An Article About Game Loop Structure](http://www.koonsolo.com/news/dewitters-gameloop/)
+
+
 
 **To Remember Quotes & Princibles**
 
