@@ -15,6 +15,7 @@
 - [Command Pattern](http://gameprogrammingpatterns.com/command.html)
 - [An Article About Game Loop Structure](http://www.koonsolo.com/news/dewitters-gameloop/)
 - [Designing a Robust Input Handling System](https://www.gamedev.net/articles/programming/general-and-gameplay-programming/designing-a-robust-input-handling-system-for-games-r2975)
+- [Monostate Pattern](https://accu.org/index.php/journals/2085)
 
 
 **To Remember Quotes & Princibles**
