@@ -1,4 +1,3 @@
-![Lina](Docs/Images/linalogofull_medium.png)
 
 ## Lina Engine  
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0) 
@@ -55,9 +54,6 @@ git clone --recursive https://github.com/inanevin/LinaEngine
 
 -  Download a binary release from [Lina Engine Build Launcher Repository](https://github.com/inanevin/Lina-Engine-Build-Launcher).
 -  Run the .jar file, launcher will open.
-
-![](Docs/Images/buildlauncher.png)
-
 -  Select the directory where you downloaded Lina Engine's source. (this repository)
 -  Select your desired build directory for project files.
 -  Select your target generator & desired build options.
@@ -138,11 +134,6 @@ cmake --build ../
 ## Notes
 
 -  OpenGL version guards have not been implemented yet, so if you are recieving memory crashes due to OpenGL buffers, please do update your graphics card to the latest version. Especially if you are running Intel HD chipsets.
-
-## Design Diagrams
-
-### System Architecture
-![Diagram 1](Docs/Images/SCS.png?raw=true "Title")
 
 ### Design Document
 
